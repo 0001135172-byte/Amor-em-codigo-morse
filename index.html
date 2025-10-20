@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amor em Código Morse</title>
+    <link rel="stylesheet" href="styles.css"> 
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+    <div id="welcome-screen" class="screen active">
+        <button id="welcome-start-btn">
+            <img src="https://uploads.onecompiler.io/43rztn6g5/43zwhvr4f/Bot%C3%A3o%20Start.png" alt="Iniciar Jogo">
+        </button> 
+    </div>
+    <div id="setup-screen" class="screen">
+        <h2>Quem é você?</h2>
+        <input type="text" id="player-name" placeholder="Digite seu nome">
+        <select id="player-gender">
+            <option value="masculino">Masculino</option>
+            <option value="feminino">Feminino</option>
+        </select>
+        <button class="setup-continue-btn2" id="setup-continue-btn">Continuar</button>
+    </div>
+    
+    <!--Tela de dificuldade-->
+    <div id="difficulty-screen" class="screen">
+      <h2>Selecione a dificuldade</h2>
+      <button class="difficulty-btn" data-difficulty="facil"><img src="https://uploads.onecompiler.io/43rztn6g5/44249m6ez/facil%20(1).png" alt="Fácil"></button>
+      <button class="difficulty-btn" data-difficulty="dificil"><img src="https://uploads.onecompiler.io/43rztn6g5/44249m6ez/dificil.png" alt="Difícil"></button>
+      <button class="difficulty-btn" data-difficulty="impossivel"><img src="https://uploads.onecompiler.io/43rztn6g5/44249m6ez/impossivil.png" alt="Impossível"></button>
+      </div>
+    
+                <!--Tela de escolher cenário-->
+    <div id="scenario-screen" class="screen">
+        
+        <div class="top-bar">
+            <button id="scenario-menu-btn" class="icon-btn">
+                &lt;
+            </button>
+            
+            <div class="top-bar-right">
+                <button id="scenario-shop-btn" class="icon-btn">🛒</button>
+                
+                <div id="scenario-wallet">
+                    <span>503.93</span>
+                    <span id="wallet-icon">💵</span>
+                </div>
+                
+                <button id="scenario-settings-btn" class="icon-btn">⚙️</button>
+            </div>
+        </div>
+        
+        <h2>ESCOLHA UM CENÁRIO:</h2>
+      <div id="scenario-selection-area">
+          <button id="prev-scenario-btn" class="arrow-btn">
+              &lt;&lt; 
+              </button>
+              
+          <div id="scenario-cards-container">
+              <div class="scenario-card" data-scenario="cinema">
+                  <div class="scenario-image"></div> 
+                  <h3>CINEMA</h3>
+              </div>
+              <div class="scenario-card" data-scenario="casa">
+                  <div class="scenario-image"></div>
+                  <h3>EM CASA</h3>
+              </div>
+          </div>
+          
+          <button id="next-scenario-btn" class="arrow-btn">
+              &gt;&gt;
+          </button>
+      </div>
+    </div>
+        
+        <!--O jogo propriamente dito-->
+    <div id="game-screen" class="screen">
+      <div id="game-stats-bar">
+          <div id="game-lives">
+              <span class="heart-icon full">❤️</span>
+              <span class="heart-icon full">❤️</span>
+              <span class="heart-icon full">❤️</span>
+          </div>
+          
+          <div class="game-stats-right">
+              <button id="game-inventory-btn" class="icon-btn">📖</button>
+              
+              <div id="game-wallet">
+                  <span>503.93</span>
+                  <span id="game-wallet-icon">💵</span>
+              </div>
+              
+              <button id="game-settings-btn" class="icon-btn">⚙️</button>
+          </div>
+      </div>
+    
+    <div id="dialogue-layer" class="game-layer active">
+    
+        <div class="character-dialogue" id="player-dialogue">
+            <div class="character-sprite" id="player-sprite">
+            </div>
+            
+            <div class="speech-bubble">
+                <p id="player-speech-text">...</p>
+            </div>
+        </div>
+        
+        <div class="character-dialogue" id="npc-dialogue">
+            <div class="character-sprite" id="npc-sprite">
+            </div>
+            
+            <div class="speech-bubble">
+                <p id="npc-speech-text">Que bom que você veio!</p>
+            </div>
+        </div>
+    </div>
+    
+    <div id="question-layer" class="game-layer">
+        
+        <div id="question-box-main">
+            
+            <div id="question-left-panel">
+                <p id="question-text">Inserir um pouquinhode texto...</p>
+                
+                <div id="symbol-options-grid">
+                    <button class="symbol-btn" data-choice="1">⚫</button>
+                    <button class="symbol-btn" data-choice="2">▲</button>
+                    <button class="symbol-btn" data-choice="3">✶</button>
+                    <button class="symbol-btn" data-choice="4">♦</button>
+                </div>
+            </div>
+            
+            <div id="question-right-panel">
+                <div id="question-sprite">
+                </div>
+                
+                <div id="emotion-bar-container">
+                    <div id="emotion-bar-fill"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+                        <!--Loja do jogo-->
+    <div id="shop-screen" class="screen">
+        <h2>Loja de Conveniência do Relacionamento</h2>
+        <div class="shop-item">
+            <div class="item-placeholder">🍫</div>
+            <h3>Caixa de Bombons (R$ 20)</h3>
+            <p>Recupera uma vida (coração).</p>
+            <button class="buy-btn" data-item="bombons">Comprar</button>
+        </div>
+        <div class="shop-item">
+            <div class="item-placeholder">📖</div>
+            <h3>Manual de Sobrevivência (R$ 30)</h3>
+            <p>Libera uma dica para a próxima pergunta. Lembre-se: "Você sempre está errado".</p>
+            <button class="buy-btn" data-item="manual">Comprar</button>
+        </div>
+        <div class="shop-item">
+            <div class="item-placeholder">🧭</div>
+            <h3>GPS Emocional (R$ 15)</h3>
+            <p>Aumenta um pouco o tempo de resposta na próxima fase.</p>
+            <button class="buy-btn" data-item="gps">Comprar</button>
+        </div>
+        <button id="close-shop-btn">Voltar ao Jogo</button>
+    </div>
+    <div id="ad-screen" class="screen">
+        <h2>Suas vidas acabaram!</h2>
+        <p>Assista a um "anúncio" para ganhar mais uma vida.</p>
+        <div id="ad-content">
+            <p>Anúncio de afiliado ou de patrocinador apareceria aqui!</p>
+            <p>Imagine aqui um produto incrível!</p>
+        </div>
+        <button id="watch-ad-btn">Assistir (5s)</button>
+    </div>
+</body>
+<script src="script.js"></script>
+</html>
