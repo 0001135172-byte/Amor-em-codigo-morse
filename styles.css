@@ -1,0 +1,694 @@
+/* ======================================================= */
+/* =============== ESTILOS GERAIS (TODAS AS TELAS) ========= */
+/* ======================================================= */
+body {
+    font-family: 'Press Start 2P', cursive;
+    background-color: #552B1B;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    text-align: center;
+    overflow: hidden;
+    font-size: 15px;
+}
+
+/* ======================================================= */
+/* =============== ESTILOS GERAIS (TODAS AS TELAS) ========= */
+/* ======================================================= */
+/* ... (Seus estilos gerais aqui) ... */
+
+.screen {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 90%;
+    max-width: 800px;
+    background-color: #792417; /* Fundo padrão das telas */
+    border: 4px solid #000000;    /* Borda padrão das telas */
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 0 15px rgba #300c07;
+}
+
+.screen.active {
+    display: flex;
+}
+
+/* ... (Resto dos estilos gerais) ... */
+
+/* ======================================================= */
+/* ============= INÍCIO: TELA DE BEM-VINDO E CONFIGURAÇÃO === */
+/* ======================================================= */
+
+/* <<<<< ADICIONE ESTE NOVO BLOCO AQUI <<<<< */
+#welcome-screen {
+    background-color: transparent; /* Remove o fundo do container da tela de boas-vindas */
+    border: none;                  /* Remove a borda do container da tela de boas-vindo */
+    box-shadow: none;              /* Remove a sombra do container da tela de boas-vindas */
+    width: 100%;                   /* Faz o container ocupar a largura total do espaço disponível */
+    max-width: none;               /* Permite que ele se estenda sem limites máximos */
+    height: 100vh;                 /* Faz com que o container ocupe a altura total da viewport */
+    border-radius: 0;              /* Remove o arredondamento */
+}
+
+
+#welcome-screen .title-container {
+    /* ... (Estilos do title-container que já tínhamos) ... */
+    /* Este div será o container da sua imagem de fundo */
+    background-image: url('./images/sua-imagem-de-fundo.png'); /* <<<<< LEMBRE-SE DE ATUALIZAR O CAMINHO E O NOME DO ARQUIVO >>>>> */
+    background-size: cover; /* Ajusta a imagem para cobrir todo o container */
+    background-repeat: no-repeat;
+    background-position: center center;
+    border: none; /* remove a borda do placeholder */
+}
+
+h1 {
+    font-size: 2.5rem;
+    color: #ff4757;
+    text-shadow: 2px 2px #000;
+}
+
+.player-name {
+    width: 1000px;
+}
+
+.morse-title {
+    font-size: 0.8rem;
+    color: #f1f1f1;
+    margin-top: -15px;
+    margin-bottom: 20px;
+}
+
+.scenario-btn {
+    background-color: #300c07;
+}
+
+.difficulty-btn {
+    background: none; /* Remove o fundo marrom do *botão* */
+    border: none;
+    padding: 0; /* Remove o preenchimento que afasta a imagem */
+    margin: 10px 0; /* Adiciona a margem vertical que queremos */
+    
+    /* Esta regra anula o 'width: 80%' da regra geral de botões */
+    width: 90%; 
+    max-width: 100%;
+    height: auto; /* A altura será definida pela imagem */
+}
+
+/* Esta é a correção principal para o "click box" */
+.difficulty-btn img {
+    width: 100%; /* Faz a IMAGEM preencher 100% do botão */
+    height: auto; /* Mantém a proporção da imagem */
+    display: block; /* Evita espaços em branco estranhos */
+}
+
+
+.setup-continue-btn2{
+    background-color: #300c07;
+    width: 200px;
+}
+
+
+input, select, button {
+    font-family: 'Press Start 2P', cursive;
+    padding: 15px;
+    margin: 10px;
+    width: 80%;
+    border-radius: 5px;
+    border: 2px solid #000000;
+    color: gray;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+input, select{
+  background-color: #300c07;
+  
+}
+
+button:hover {
+    color: white;
+    transform: translateY(-2px);
+}
+/* ======================================================= */
+/* ===================== FIM ESTILOS GERAIS ================ */
+/* ======================================================= */
+
+
+/* ======================================================= */
+/* ============= INÍCIO: TELA DE BEM-VINDO E CONFIGURAÇÃO === */
+/* ======================================================= */
+
+/* Aplica a imagem de fundo na página inteira */
+body {
+    background-image: url('https://uploads.onecompiler.io/43rztn6g5/43zwhvr4f/Tela%20Inicial.png');
+    background-size: cover;      /* Garante que a imagem cubra toda a tela */
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* Deixa a tela de boas-vindas transparente para o fundo do body aparecer */
+#welcome-screen {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    padding: 0;
+}
+
+/* --- ESTILO DO BOTÃO DE IMAGEM (START) --- */
+
+/* Estilo para o BOTÃO (container da imagem) */
+#welcome-start-btn {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    transition: transform 0.2s ease-in-out;
+    margin-top: 20%; /* Use isto para ajustar a posição vertical do botão */
+    margin-left: 65%;
+}
+
+/* Estilo para a IMAGEM DENTRO do botão */
+#welcome-start-btn img {
+    width: 20%; /* <<< É AQUI QUE VOCÊ CONTROLA O TAMANHO! */
+    height: auto;
+    display: block;
+}
+
+/* Efeito de hover no botão */
+#welcome-start-btn:hover {
+    
+}
+
+/* ======================================================= */
+/* ============== FIM: TELA DE BEM-VINDO E CONFIGURAÇÃO ==== */
+/* ======================================================= */
+
+
+
+/* ======================================================= */
+/* ============== INÍCIO: TELA DE JOGO (NOVA) ============== */
+/* ======================================================= */
+
+/* * 1. O CONTÊINER PRINCIPAL DA TELA
+ * Esta é a nossa "mesa de trabalho".
+ * - 'position: relative' é a "âncora" para os elementos que vamos posicionar dentro dela.
+ * - 'justify-content: flex-start' alinha tudo ao topo.
+ * - O resto zera os estilos padrão da .screen para termos controle total.
+ */
+#game-screen {
+    background-color: transparent;
+    border: none;
+    box-shadow: none;
+    width: 100%;
+    max-width: none;
+    height: 100vh;
+    padding: 0;
+    position: relative; /* ESSENCIAL para posicionar as camadas filhas */
+    justify-content: flex-start;
+    
+    /* Professor: É aqui que o JavaScript vai colocar o fundo do cenário! */
+    /* Exemplo: background-image: url('./imagens/cenario-coffee.png'); */
+    background-size: cover;
+    background-position: center;
+}
+
+/* * 2. O INTERRUPTOR DAS CAMADAS (A MÁGICA!)
+ * Por padrão, toda camada do jogo fica escondida.
+ */
+.game-layer {
+    display: none;
+}
+/* A camada que tiver a classe '.active' fica visível. É isso! */
+.game-layer.active {
+    display: flex; /* Usamos flex para nos ajudar a alinhar o conteúdo interno */
+}
+
+/* ======================================================= */
+/* ============= AJUSTES: TELA DE DIFICULDADE ============ */
+/* ======================================================= */
+
+/* 1. Diminui o tamanho da "caixa marrom" SÓ para esta tela */
+#difficulty-screen {
+    max-width: 600px; /* Mais estreito que os 800px padrão */
+    gap: 15px; /* Adiciona um espaço entre o título e os botões */
+}
+
+
+/* * ======================================================= * */
+/* * ============== 3. BARRA DE STATUS (TOPO) ============== * */
+/* * ======================================================= * */
+
+#game-stats-bar {
+    position: absolute; /* Flutua sobre o conteúdo */
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between; /* Corações para a esquerda, resto para a direita */
+    align-items: center;
+    box-sizing: border-box; /* Garante que o padding não aumente a largura */
+}
+
+#game-lives {
+    display: flex;
+    gap: 5px;
+}
+
+.heart-icon {
+    font-size: 2rem; /* Tamanho dos corações */
+}
+
+.game-stats-right {
+    display: flex;
+    align-items: center;
+    gap: 20px; /* Espaço entre livro, dinheiro e config */
+}
+
+/* Reutilizando o estilo .icon-btn que já criamos */
+#game-inventory-btn, #game-settings-btn {
+    width: 48px;
+    height: 48px;
+    /* Professor: Adicione aqui as imagens de fundo para o livro e a engrenagem! */
+    background-color: rgba(0,0,0,0.5); /* Fundo temporário */
+}
+
+#game-wallet {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.1rem;
+    background-color: rgba(0,0,0,0.5);
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+#game-wallet-icon {
+    color: transparent;
+    background-color: #00A800; /* Verde-dinheiro */
+    width: 35px;
+    height: 20px;
+    border-radius: 3px;
+    border: 2px solid black;
+}
+
+
+/* * ======================================================= * */
+/* * ============ 4. CAMADA DE DIÁLOGO (MODO 1) ============ * */
+/* * ======================================================= * */
+
+#dialogue-layer {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 35%; /* Ocupa a parte inferior da tela */
+    justify-content: space-between; /* Joga os personagens para os cantos */
+    align-items: flex-end; /* Alinha na base */
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.character-dialogue {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Placeholders para as imagens dos personagens */
+.character-sprite {
+    width: 128px; /* Tamanho da sua imagem pixel art */
+    height: 128px;
+    background-color: rgba(0,0,0,0.7);
+    border: 4px solid #fff;
+    margin-bottom: -10px; /* Faz o balão sobrepor um pouco */
+    z-index: 2; /* Garante que a sprite fique na frente do balão */
+}
+
+.speech-bubble {
+    background-color: #fff;
+    color: #000;
+    border: 4px solid #000;
+    border-radius: 10px;
+    padding: 15px;
+    width: 300px; /* Largura do balão */
+    min-height: 50px;
+    font-size: 0.9rem;
+}
+/* Ajusta o balão do jogador para alinhar à esquerda */
+#player-dialogue .speech-bubble {
+    text-align: left;
+}
+
+
+/* * ======================================================= * */
+/* * ============ 5. CAMADA DE PERGUNTA (MODO 2) ============ * */
+/* * ======================================================= * */
+
+#question-layer {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    justify-content: center;
+    align-items: flex-end; /* Alinha o retângulo marrom na base */
+    padding-bottom: 2%; /* Um pequeno espaço da borda inferior */
+}
+
+/* O retângulo marrom principal */
+#question-box-main {
+    background-color: #8C5637; /* Marrom-claro do seu mockup */
+    border: 5px solid #000;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 900px;
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+    box-shadow: 0px -5px 15px rgba(0,0,0,0.3);
+}
+
+/* Painel da Esquerda (Texto e Botões) */
+#question-left-panel {
+    flex: 1; /* Ocupa o espaço disponível */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+#question-text {
+    color: #fff;
+    font-size: 1rem;
+    text-align: left;
+    margin: 0 0 20px 0; /* Margem apenas na parte inferior */
+}
+
+#symbol-options-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* 2 colunas */
+    grid-template-rows: 1fr 1fr;    /* 2 linhas */
+    gap: 15px;
+}
+
+/* Botões de Símbolo */
+.symbol-btn {
+    background-color: #552B1B; /* Marrom-escuro */
+    border: 4px solid #000;
+    border-radius: 10px;
+    font-size: 2rem;
+    color: #fff;
+    padding: 10px;
+    margin: 0;
+    width: 100%;
+    aspect-ratio: 1 / 1; /* Garante que sejam quadrados perfeitos */
+}
+.symbol-btn:hover {
+    background-color: #300c07;
+    color: #fff;
+}
+
+/* Painel da Direita (Sprite e Barra) */
+#question-right-panel {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end; /* Alinha na base */
+    gap: 15px;
+}
+
+/* Placeholder para a sprite da garota */
+#question-sprite {
+    width: 96px;
+    height: 96px;
+    background-color: rgba(0,0,0,0.5);
+    border: 3px solid #fff;
+}
+
+/* Barra de Emoção */
+#emotion-bar-container {
+    background-color: #000;
+    border-radius: 10px;
+    padding: 5px;
+    height: 200px; /* Altura da barra */
+    width: 40px;
+    display: flex;
+    align-items: flex-end; /* A barra crescerá de baixo para cima */
+}
+#emotion-bar-fill {
+    background-color: #f7e302; /* Começa amarela */
+    width: 100%;
+    height: 50%; /* Começa na metade */
+    border-radius: 5px;
+    transition: height 0.5s ease, background-color 0.5s ease;
+}
+
+/* ======================================================= */
+/* ============== FIM: TELA DE JOGO (NOVA) ================ */
+/* ======================================================= */
+
+
+/* ======================================================= */
+/* ================= INÍCIO: TELA DA LOJA ================== */
+/* ======================================================= */
+#shop-screen h2 {
+    margin-bottom: 30px;
+}
+.shop-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    border: 2px solid #fff;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+}
+.shop-item h3, .shop-item p {
+    text-align: left;
+    margin: 0 15px;
+    flex: 1;
+}
+.shop-item p { font-size: 0.7rem; }
+.item-placeholder { font-size: 2.5rem; }
+/* ======================================================= */
+/* =================== FIM: TELA DA LOJA =================== */
+/* ======================================================= */
+
+/* Transição suave para o fundo preto */
+body.fade-to-black {
+    background-image: none !important;
+    background-color: #8C5637 !important;
+    transition: background-color 0.5s ease-in-out;
+}
+/* ======================================================= */
+/* ============= INÍCIO: TELA DE CENÁRIO (NOVO) ============ */
+/* ======================================================= */
+
+/* * 1. O OVERRIDE DA TELA
+ * Nós "zeramos" o estilo padrão da .screen para que 
+ * a tela de cenário possa ocupar mais espaço e 
+ * não tenha aquele fundo vermelho e borda.
+ */
+#scenario-screen {
+    background-color: transparent;
+    border: none;
+    box-shadow: none;
+    width: 95%;             /* Ocupa 95% da largura */
+    max-width: 1400px;      /* Permite ser bem larga em telas grandes */
+    height: 95vh;           /* Ocupa 95% da altura */
+    justify-content: flex-start; /* Alinha o conteúdo ao topo */
+    padding: 20px;
+    gap: 40px; /* Adiciona um espaço entre os elementos (barra, título, cartões) */
+}
+
+/* * 2. A BARRA SUPERIOR (HEADER)
+ */
+.top-bar {
+    width: 100%;
+    display: flex;
+    justify-content: space-between; /* Isso joga o ícone da esquerda para um lado e o da direita para o outro */
+    align-items: center;
+}
+
+.top-bar-right {
+    display: flex;
+    align-items: center;
+    gap: 25px; /* Espaço entre o carrinho, dinheiro e configurações */
+}
+
+/* * 3. ESTILO BASE DOS ÍCONES (IMPORTANTE!)
+ * Este é o "truque" para usar suas imagens.
+ */
+.icon-btn {
+    background-color: transparent;
+    border: none;
+    color: transparent; /* ESCONDE o texto/emoji (🛒, ⚙️) que colocamos no HTML */
+    cursor: pointer;
+    padding: 0;
+    width: 48px;  /* Largura padrão do seu ícone pixel art */
+    height: 48px; /* Altura padrão do seu ícone pixel art */
+    
+    /* Configurações para a imagem de fundo */
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+/* * 3.1. IMAGENS DOS ÍCONES (PLACEHOLDERS)
+ * Professor: Aqui é onde você vai colocar suas imagens!
+ * Basta trocar 'CAMINHO/PARA/SUA/IMAGEM.png' pelo local real.
+ */
+#scenario-menu-btn {
+    /* background-image: url('CAMINHO/PARA/ICONE-VOLTAR.png'); */
+    background-color: #ff0000; /* Vermelho (APENAS UM MARCADOR VISUAL) */
+}
+#scenario-shop-btn {
+    /* background-image: url('CAMINHO/PARA/ICONE-CARRINHO.png'); */
+    background-color: #00ff00; /* Verde (APENAS UM MARCADOR VISUAL) */
+}
+#scenario-settings-btn {
+    /* background-image: url('CAMINHO/PARA/ICONE-CONFIG.png'); */
+    background-color: #0000ff; /* Azul (APENAS UM MARCADOR VISUAL) */
+}
+
+/* * 4. CARTEIRA (DINHEIRO)
+ */
+#scenario-wallet {
+    display: flex;
+    align-items: center;
+    color: #fff;
+    font-size: 1.1rem; /* Um pouco maior */
+    gap: 10px;
+}
+
+#wallet-icon {
+
+    color: transparent;        /* Esconde o emoji 💵 */
+    border: 3px solid #000;
+    border-radius: 5px;
+    width: 40px;
+    height: 25px;
+    box-shadow: 3px 3px 0px #000; /* Sombra pixel art */
+}
+
+/* * 5. TÍTULO "ESCOLHA UM CENÁRIO"
+ */
+#scenario-screen h2 {
+    background-color: #8C5637; /* Marrom-claro (cor dos cartões) */
+    border: 4px solid #000;    /* Borda preta */
+    color: #fff;
+    padding: 15px 25px;
+    border-radius: 10px;
+    font-size: 1.3rem;
+    margin: 0; /* Remove margens padrão */
+
+    /* Este é o "brilho" azul do seu mockup */
+    outline: 4px solid #48A0C0;
+    outline-offset: 4px; /* Espaço entre a borda preta e o brilho azul */
+}
+
+/* * 6. ÁREA DE SELEÇÃO (O CARROSSEL)
+ */
+#scenario-selection-area {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center; /* Centraliza tudo */
+    gap: 20px; /* Espaço entre setas e cartões */
+}
+
+/* * 6.1. BOTÕES DE SETA
+ * (Mesma técnica dos ícones)
+ */
+.arrow-btn {
+    background-color: transparent;
+    border: none;
+    color: transparent; /* Esconde o texto "<<" e ">>" */
+    cursor: pointer;
+    padding: 0;
+    width: 64px;  /* Tamanho da sua seta pixel art */
+    height: 64px; /* Tamanho da sua seta pixel art */
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+/* * 6.2. IMAGENS DAS SETAS (PLACEHOLDERS)
+ * Professor: Aqui você coloca as imagens das suas setas laranjas!
+ */
+#prev-scenario-btn {
+    /* background-image: url('CAMINHO/PARA/SETA-ESQUERDA.png'); */
+    background-color: #ffa500; /* Laranja (APENAS UM MARCADOR VISUAL) */
+}
+#next-scenario-btn {
+    /* background-image: url('CAMINHO/PARA/SETA-DIREITA.png'); */
+    background-color: #ffa500; /* Laranja (APENAS UM MARCADOR VISUAL) */
+}
+
+
+/* * 7. CONTÊINER DOS CARTÕES
+ */
+#scenario-cards-container {
+    display: flex;
+    justify-content: center;
+    gap: 50px; /* Espaço grande entre os dois cartões */
+}
+
+/* * 8. O CARTÃO DE CENÁRIO (A PARTE MAIS LEGAL!)
+ */
+.scenario-card {
+    background-color: #8C5637; /* Marrom-claro (mesmo do título) */
+    border: 5px solid #000;
+    border-radius: 20px; /* Cantos bem arredondados */
+    padding: 15px;
+    width: 320px; /* Largura fixa para o cartão */
+    cursor: pointer;
+    transition: all 0.1s ease-out; /* Transição suave */
+    
+    /* Esta é a MÁGICA: a sombra 3D pixel art! */
+    box-shadow: 10px 10px 0px #000; 
+}
+
+/* Efeito ao clicar/passar o mouse */
+.scenario-card:hover {
+    /* Move o cartão "para dentro" da sombra */
+    transform: translate(5px, 5px); 
+    /* Diminui a sombra para dar a sensação de "pressionado" */
+    box-shadow: 5px 5px 0px #000; 
+}
+
+/* * 9. O "QUADRADO MARROM" (Placeholder da imagem do cenário)
+ */
+.scenario-image {
+    width: 100%;
+    height: 180px; /* Altura fixa para a imagem */
+    background-color: #552B1B; /* Marrom-escuro (cor do fundo do body) */
+    border: 4px solid #000;
+    border-radius: 10px; /* Cantos arredondados internos */
+    margin-bottom: 15px;
+}
+
+/* * 10. TÍTULO DO CARTÃO (ex: "CINEMA")
+ */
+.scenario-card h3 {
+    color: #fff;
+    font-size: 1.1rem;
+    text-align: center;
+    margin: 0;
+}
+
+/* ======================================================= */
+/* ============== FIM: TELA DE CENÁRIO (NOVO) ============== */
+/* ======================================================= */    
+    
+    
+    
+    
+    
+}
